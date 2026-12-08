@@ -1,0 +1,11 @@
+langgraph
+langchain-core
+langchain-google-genai
+faiss-cpu
+numpy
+pandas
+pydantic
+python-dotenv
+requests
+mcp>=2,<3
+streamlit
